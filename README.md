@@ -1,0 +1,1 @@
+nvim config of mine
